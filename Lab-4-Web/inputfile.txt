@@ -1,0 +1,10 @@
+NAVIGATE google.com
+NAVIGATE ku.edu
+NAVIGATE boardgamegeek.com
+HISTORY
+BACK
+BACK
+NAVIGATE betterlivingthroughcrockpots.com
+BACK
+HISTORY
+EXIT

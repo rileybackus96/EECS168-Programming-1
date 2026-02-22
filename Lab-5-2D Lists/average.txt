@@ -1,0 +1,4 @@
+The average of line 1 is: 2.5
+The average of line 2 is: 6.5
+The average of line 3 is: 10.5
+The average of line 4 is: 14.5
